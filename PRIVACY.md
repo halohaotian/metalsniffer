@@ -47,4 +47,4 @@ If we ever change our data practices, we will update this policy accordingly.
 ## Contact
 
 If you have questions about this privacy policy, please contact us at:
-- GitHub: https://github.com/halohaotian/metalsniffer
+halohaotianwu@gmail.com
